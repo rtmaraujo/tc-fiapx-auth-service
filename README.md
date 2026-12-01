@@ -1,5 +1,8 @@
 # tc-fiapx-auth-service
 
+[![CI](https://github.com/rtmaraujo/tc-fiapx-auth-service/actions/workflows/ci.yml/badge.svg)](https://github.com/rtmaraujo/tc-fiapx-auth-service/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/rtmaraujo/tc-fiapx-auth-service/actions/workflows/codeql.yml/badge.svg)](https://github.com/rtmaraujo/tc-fiapx-auth-service/actions/workflows/codeql.yml)
+
 Microsservico de autenticacao do FIAP X (Fase 5). Responsavel por cadastro, login e emissao/validacao de JWT.
 
 ## Stack
